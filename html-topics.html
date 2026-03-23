@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML topics · LearningHub</title>
+ 
+   <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/fav.jpg">
+</head>
+<body>
+
+
+   <nav class="navbar">
+    <div class="logo">
+       <img src="images/img3.jpg" alt="LearningHub Logo">
+        <span>LearningHub</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-placeholder"></div>
+  </nav>
+
+  
+  <div class="topic-container">
+    
+    <aside class="sidebar">
+      <a href="html-topics.html" class="sidebar-item active">HTML</a>
+      <a href="css-topics.html" class="sidebar-item">CSS</a>
+    </aside>
+
+   
+    <section class="topic-content">
+      <h2>HTML topics</h2>
+
+     
+      <article class="topic-block">
+        <h3>1. HTML</h3>
+        <div class="explain"><strong>Explanation:</strong> HTML (HyperText Markup Language) is the foundational language used to design the structure of web pages. It uses elements and tags to define content such as headings, paragraphs, images, links, and forms. HTML works together with CSS for styling and JavaScript for interactivity to build complete web applications.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;!DOCTYPE html&gt; &lt;html&gt; ... &lt;/html&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <code>&lt;html&gt;&lt;head&gt;&lt;title&gt;page&lt;/title&gt;&lt;/head&gt;&lt;body&gt;content&lt;/body&gt;&lt;/html&gt;</code></div>
+      </article>
+
+      <article class="topic-block">
+        <h3>2. Basic structure</h3>
+        <div class="explain"><strong>Explanation:</strong> Every HTML document has a minimal required structure: doctype, html, head, and body.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;...&lt;/title&gt;&lt;/head&gt;&lt;body&gt;...&lt;/body&gt;&lt;/html&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <pre style="margin:0; font-size:0.9rem;">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;My site&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;p&gt;Hello&lt;/p&gt;&lt;/body&gt;
+&lt;/html&gt;</pre></div>
+      </article>
+
+      <!-- 3. Tag -->
+      <article class="topic-block">
+        <h3>3. Tag</h3>
+        <div class="explain"><strong>Explanation:</strong> An HTML tag is a fundamental building block of HTML used to define elements on a web page. Tags are enclosed within angle brackets, and usually come in pairs with an opening and closing tag. They help the browser understand how to display content such as text, images, links, and more</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;tagname&gt; content &lt;/tagname&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <code>&lt;p&gt;this is a paragraph&lt;/p&gt;</code> → <p style="display:inline;">this is a paragraph</p></div>
+      </article>
+
+     
+      <article class="topic-block">
+        <h3>4. Element</h3>
+        <div class="explain"><strong>Explanation:</strong> An HTML element is a complete unit in HTML that includes an opening tag, content, and a closing tag. It defines how content is structured and displayed on a web page. For example, a paragraph element includes the  opening tag, the text content, and the  closing tag.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;tag&gt;content&lt;/tag&gt;</code> – the whole thing is the element.</div>
+        <div class="example"> <strong>Example:</strong> <code>&lt;h1&gt;Title&lt;/h1&gt;</code> – here “<h1 style="display:inline; margin:0;">Title</h1>” is the element.</div>
+      </article>
+
+      <article class="topic-block">
+        <h3>5. Container elements</h3>
+        <div class="explain"><strong>Explanation:</strong> A container element in HTML is an element that consists of an opening tag, content, and a closing tag. It is used to wrap and structure content within a web page. For example, elements are container elements because they enclose content between their start and end tags</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;div&gt; ... &lt;/div&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <div style="border:1px dashed #aaa; padding:4px;">this div is a container</div></div>
+      </article>
+
+   
+      <article class="topic-block">
+        <h3>6. Self‑closing elements</h3>
+        <div class="explain"><strong>Explanation:</strong>A self-closing element, also known as an empty element, is an HTML element that does not require a closing tag because it does not contain any content. These elements are used to perform specific tasks such as inserting images or line breaks</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;tagname&gt;</code> or <code>&lt;tagname /&gt;</code> (XML style).</div>
+        <div class="example"><strong>Example:</strong> <code>&lt;img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='12' viewBox='0 0 30 12'%3E%3Crect width='30' height='12' fill='%23ccc'/%3E%3Ctext x='2' y='9' font-size='8'%3Eimg%3C/text%3E%3C/svg%3E" alt="sample"&gt;</code> → <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='12' viewBox='0 0 30 12'%3E%3Crect width='30' height='12' fill='%23ccc'/%3E%3Ctext x='2' y='9' font-size='8' fill='%23333'%3Eimg%3C/text%3E%3C/svg%3E" alt="sample" style="vertical-align:middle;"></div>
+      </article>
+
+
+      <article class="topic-block">
+        <h3>7. Block‑level elements</h3>
+        <div class="explain"><strong>Explanation:</strong>Block-level elements in HTML are elements that occupy the entire width available and always start on a new line. They are mainly used to structure the layout of a web page.</div>
+        <div class="syntax"><strong>Syntax:</strong> used as <code>&lt;p&gt;text&lt;/p&gt;</code> (block).</div>
+        <div class="example"><strong>Example:</strong> <div style="border:1px solid #ccc; padding:2px;">this div is block‑level (new line)</div></div>
+      </article>
+
+      <article class="topic-block">
+        <h3>8. Inline elements</h3>
+        <div class="explain"><strong>Explanation:</strong>Inline elements in HTML are elements that do not start on a new line and only occupy the space required by their content. They are typically used for styling or formatting small portions of text within a block-level element.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;span&gt;text&lt;/span&gt;</code></div>
+        <div class="example"><strong>Example:</strong> This <span style="background:#eef;">span</span> sits inline.</div>
+      </article>
+
+    
+      <article class="topic-block">
+        <h3>9. Semantic tag</h3>
+        <div class="explain"><strong>Explanation:</strong>Semantic elements in HTML are elements that provide meaningful information about the content they contain, both to developers and browsers. They improve code readability, accessibility, and SEO</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;article&gt; ... &lt;/article&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <code>&lt;nav&gt;navigation&lt;/nav&gt;</code> – defines a navigation block.</div>
+      </article>
+
+      
+      <article class="topic-block">
+        <h3>10. Non‑semantic tag</h3>
+        <div class="explain"><strong>Explanation:</strong>Non-semantic elements in HTML are elements that do not provide any meaningful information about the content they contain. They are mainly used for layout and styling purposes </div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;div&gt;group&lt;/div&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <div style="background:#f9f9f9;">this is a non‑semantic div</div></div>
+      </article>
+
+     
+      <article class="topic-block">
+        <h3>11. Formatting tags</h3>
+        <div class="explain"><strong>Explanation:</strong>Formatting tags in HTML are used to modify the appearance of text without affecting its structure. They are mainly used to highlight, emphasize, or style content </div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;strong&gt;bold text&lt;/strong&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <b>bold</b>, <i>italic</i>, <mark>marked</mark>.</div>
+      </article>
+
+      
+      <article class="topic-block">
+        <h3>12. Attributes</h3>
+        <div class="explain"><strong>Explanation:</strong>An attribute in HTML is used to define additional properties or information about an element. Attributes are always specified in the opening tag and usually come in name-value pairs, such as class="container" or id="header"</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;tag attribute="value"&gt;content&lt;/tag&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <code>&lt;a href="https://example.com"&gt;click&lt;/a&gt;</code> → <a href="#">click</a></div>
+      </article>
+
+    
+      <article class="topic-block">
+        <h3>13. Types of attribute (local & global)</h3>
+        <div class="explain"><strong>Explanation:</strong>HTML attributes are broadly divided into two types: global attributes and element-specific attributes. Global attributes can be used with any HTML element, such as id, class, and style. Element-specific attributes are used only with particular tags</div>
+        <div class="syntax"><strong>Syntax:</strong> global: <code>class="name"</code> / local: <code>src="url"</code></div>
+        <div class="example"><strong>Example:</strong> <code>&lt;img src="photo.jpg" alt="text"&gt;</code> – <code>src</code> is local, <code>alt</code> is specific to img.</div>
+      </article>
+
+      <article class="topic-block">
+        <h3>14. HTML Forms</h3>
+        <div class="explain"><strong>Explanation:</strong>An HTML form is used to collect user input and send that data to a server for processing. It contains form elements such as input fields, labels, buttons, checkboxes, and radio buttons. The form tag is used along with attributes like action and method to define how and where the data is submitted</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;form action="/submit"&gt; ... &lt;/form&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <form style="display:inline;"> <input type="text" size="12" placeholder="name"> <button type="button">send</button> </form> (mini form)</div>
+      </article>
+
+      <article class="topic-block">
+        <h3>15. HTML Tables</h3>
+        <div class="explain"><strong>Explanation:</strong>An HTML table is used to organize and display data in a structured format using rows and columns. It is created using the table</table> </div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;cell&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></div>
+        <div class="example"><strong>Example:</strong> 
+          <table style="border-collapse:collapse; display:inline-table; border:1px solid #aaa; font-size:0.9rem;">
+            <tr><th style="border:1px solid #aaa; padding:2px 6px;">A</th><th style="border:1px solid #aaa; padding:2px 6px;">B</th></tr>
+            <tr><td style="border:1px solid #aaa; padding:2px 6px;">1</td><td style="border:1px solid #aaa; padding:2px 6px;">2</td></tr>
+          </table>
+        </div>
+      </article>
+
+
+      <article class="topic-block">
+        <h3>16. Ordered & unordered lists</h3>
+        <div class="explain"><strong>Explanation:</strong>In HTML, lists are used to organize items. An ordered list displays items in a numbered sequence using the ol tag, while an unordered list displays items with bullet points using the ul tag. Each item in both lists is defined using the li tag.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;ul&gt;&lt;li&gt;item&lt;/li&gt;&lt;/ul&gt;</code> / <code>&lt;ol&gt;&lt;li&gt;item&lt;/li&gt;&lt;/ol&gt;</code></div>
+        <div class="example"><strong>Example:</strong> 
+          <ul style="margin:0 0 0 1.2rem;"><li>coffee</li><li>tea</li></ul>
+          <ol style="margin:0 0 0 1.2rem;"><li>first</li><li>second</li></ol>
+        </div>
+      </article>
+
+      <article class="topic-block">
+        <h3>17. Media tags</h3>
+        <div class="explain"><strong>Explanation:</strong>Meta tags in HTML are used to define metadata about a web page, such as its description, character encoding, author, and viewport settings. These tags are placed inside the head section and are not visible on the web page, but they help in SEO, browser behavior, and responsiveness </div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;video src="clip.mp4" controls&gt;&lt;/video&gt;</code></div>
+        <div class="example"><strong>Example:</strong> <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='20' viewBox='0 0 60 20'%3E%3Crect width='60' height='20' fill='%23ddd'/%3E%3Ctext x='10' y='14' font-size='10' fill='%23333'%3Emedia sample%3C/text%3E%3C/svg%3E" alt="media placeholder" style="vertical-align:middle;"> (inline dummy)</div>
+      </article>
+
+    
+
+    </section> 
+  </div> 
+
+  <footer class="page-footer">
+    <p>© 2025 LearningHub</p>
+  </footer>
+
+  
+</body>
+</html>

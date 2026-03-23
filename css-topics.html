@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS topics · LearningHub</title>
+  <link rel="stylesheet" href="css/style.css">
+   <link rel="shortcut icon" href="images/fav.jpg">
+</head>
+<body>
+   <nav class="navbar">
+    <div class="logo">
+       <img src="images/img3.jpg" alt="LearningHub Logo">
+        <span>LearningHub</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-placeholder"></div>
+  </nav>
+
+  <div class="topic-container">
+
+    <aside class="sidebar">
+      <a href="html-topics.html" class="sidebar-item"> HTML</a>
+      <a href="css-topics.html" class="sidebar-item active">CSS</a>
+    </aside>
+
+  
+    <section class="topic-content">
+      <h2>CSS topics</h2>
+
+      
+      <article class="topic-block">
+        <h3>1. CSS (Cascading Style Sheets)</h3>
+        <div class="explain"><strong>Definition:</strong> CSS is the language used to style HTML documents — it controls colours, fonts, spacing and layout.</div>
+        <div class="syntax"> <strong>Syntax:</strong> <code>selector { property: value; }</code></div>
+        <div class="example"> <strong>Example:</strong> <span style="color:#0066cc;">h1 { color: navy; }</span> makes all h1 headings navy.</div>
+      </article>
+
+    
+      <article class="topic-block">
+        <h3>2. CSS basic properties</h3>
+        <div class="explain"><strong>Definition:</strong> Fundamental properties like <code>color</code>, <code>font-size</code>, <code>background</code>, <code>width</code> and <code>text-align</code>.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>p { font-size: 16px; background: lightgray; text-align: center; }</code></div>
+        <div class="example"><strong>Example:</strong> <span style="font-size:1.2rem; background:#f9e68c; padding:2px 6px;">styled text</span> (background, font‑size)</div>
+      </article>
+
+      
+      <article class="topic-block">
+        <h3>3. Types of stylesheet</h3>
+        <div class="explain"><strong>Definition:</strong> Three ways to apply CSS: inline (in <code>style</code> attribute), internal (<code>&lt;style&gt;</code> in head), external (<code>.css</code> file).</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> (external) / <code>&lt;style&gt; body {} &lt;/style&gt;</code> (internal)</div>
+        <div class="example"><strong>Example:</strong> this page uses an external <code>style.css</code> (linked in head)</div>
+      </article>
+
+     
+      <article class="topic-block">
+        <h3>4. Box model</h3>
+        <div class="explain"><strong>Definition:</strong> Every element is a rectangular box: content, padding, border, and margin.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>div { margin: 12px; border: 2px solid black; padding: 8px; }</code></div>
+        <div class="example"><strong>Example:</strong> <span style="display:inline-block; padding:8px; border:2px solid #2a7f62; background:#e0f2e9; margin:4px;">box</span> shows padding + border</div>
+      </article>
+
+      <article class="topic-block">
+        <h3>5. Margin</h3>
+        <div class="explain"><strong>Definition:</strong> Margin creates space outside the element's border, pushing other elements away.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>margin: 10px 20px; /* top/bottom 10px, left/right 20px */</code></div>
+        <div class="example"><strong>Example:</strong> two boxes with margin: <span style="background:#c9e4ff; margin:0 16px 0 0;">left box</span>↔<span style="background:#c9e4ff; margin:0 0 0 16px;">right box</span> (horizontal margin)</div>
+      </article>
+
+
+      <article class="topic-block">
+        <h3>6. Padding</h3>
+        <div class="explain"><strong>Definition:</strong> Padding creates space inside the element, between the content and its border.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>padding: 12px 8px; /* 12px top/bottom, 8px left/right */</code></div>
+        <div class="example"><strong>Example:</strong> <span style="background:#fed9b7; padding:10px 18px; border:1px solid #b75600;">extra inner space</span></div>
+      </article>
+
+      <article class="topic-block">
+        <h3>7. Flexbox and properties</h3>
+        <div class="explain"><strong>Definition:</strong> Flexbox is a one‑dimensional layout method for aligning items in rows/columns. Key properties: <code>display:flex</code>, <code>justify-content</code>, <code>align-items</code>, <code>gap</code>.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>.container { display: flex; justify-content: space-around; }</code></div>
+        <div class="example"><strong>Example:</strong> <span style="display:inline-flex; gap:12px; background:#eee; padding:6px;"><span style="background:#b4d6fe;">⬜ item 1</span> <span style="background:#b4d6fe;">⬜ item 2</span> <span style="background:#b4d6fe;">⬜ item 3</span></span></div>
+      </article>
+
+     
+      <article class="topic-block">
+        <h3>8. CSS units</h3>
+        <div class="explain"><strong>Definition:</strong> Absolute units (px, cm, in) and relative units (%, em, rem, vw, vh).</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>width: 50%; font-size: 1.2rem; margin: 2em;</code></div>
+        <div class="example"><strong>Example:</strong> <span style="font-size:1.5rem;">1.5rem</span> / <span style="width:40%; background:#d3d3d3; display:inline-block;">40% width</span></div>
+      </article>
+
+   
+      <article class="topic-block">
+        <h3>9. Grid system</h3>
+        <div class="explain"><strong>Definition:</strong> CSS Grid is a two‑dimensional layout system for rows and columns (<code>display: grid</code>).</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>display: grid; grid-template-columns: 1fr 2fr; gap: 10px;</code></div>
+        <div class="example"><strong>Example (mini grid):</strong> 
+          <span style="display:inline-grid; grid-template-columns:30px 30px; gap:4px; background:#ddd; padding:4px;">
+            <span style="background:#b0c4de;">1</span><span style="background:#b0c4de;">2</span>
+            <span style="background:#b0c4de;">3</span><span style="background:#b0c4de;">4</span>
+          </span>
+        </div>
+      </article>
+
+      <article class="topic-block">
+        <h3>10. CSS transition & hover effects</h3>
+        <div class="explain"><strong>Definition:</strong> Smoothly animate changes when an element is hovered, using <code>transition</code> and <code>:hover</code>.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>button { transition: 0.3s; } button:hover { background: green; }</code></div>
+        <div class="example"><strong>Example (hover the text):</strong> <span style="transition: all 0.2s; display:inline-block;" onmouseover="this.style.backgroundColor='#b0e57c'; this.style.transform='scale(1.05)';" onmouseout="this.style.backgroundColor='transparent'; this.style.transform='scale(1)';">✨ hover over me ✨</span> (background + scale)</div>
+      </article>
+
+  
+      <article class="topic-block">
+        <h3>11. z‑index</h3>
+        <div class="explain"><strong>Definition:</strong> Controls the stacking order of positioned elements. Higher value appears on top.</div>
+        <div class="syntax"><strong>Syntax:</strong> <code>position: relative; z-index: 10;</code></div>
+        <div class="example"><strong>Example:</strong> <span style="position:relative; z-index:2; background:#ffe0a3; padding:2px 6px;">top layer</span> (imagine behind/overlap)</div>
+      </article>
+
+    </section> 
+  </div>
+
+  <footer class="page-footer">
+    <p>© 2025 LearningHub</p>
+  </footer>
+
+  <script>
+    
+  </script>
+</body>
+</html>
